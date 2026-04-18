@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Purchase Details
+{% endblock %}
+
+{% block main %}
+    <h1>Successful Purchase</h1>
+    <p>Symbol: {{ symbol }}</p>
+    <p>Shares: {{ shares }}</p>
+    <p>Price per Share: {{ price }}</p>
+    <p>Total Cost: {{ total_cost }}</p>
+{% endblock %}

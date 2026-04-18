@@ -1,0 +1,38 @@
+{% extends "dashboard.html" %}
+
+{% block title %}
+    My children's absences
+{% endblock %}
+
+{% block main %}
+<div class="elements1">
+    <div class="one">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Birthday</th>
+                    <th>Educational Institution</th>
+                    <th>Academic Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- TODO: Loop through the database entries to display them in this table -->
+                {% for child in children %}
+                <tr>
+                    <td>{{child.ID}}</td>
+                    <td>{{child.first_name}}</td>
+                    <td>{{child.last_name}}</td>
+                    <td>{{child.Birthday}}</td>
+                    <td>{{child.EI}}</td>
+                    <td>{{child.AcademicL}}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+{% endblock %}

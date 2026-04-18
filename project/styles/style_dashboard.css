@@ -1,0 +1,106 @@
+body {
+    font-family: sans-serif;
+
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    min-height: 100vh;
+
+}
+.header{
+    background-color: #1E88E5;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+body section div{
+    margin: 10px;
+    height: 80px;
+
+    width: 400px;
+}
+.acount{
+
+    display: flex;
+    align-items: center;
+}
+.logo{
+
+    display: flex;
+    align-items: center;
+    direction: rtl;
+}
+img{
+    height: 100%;
+    width: 80px;
+    margin: 10px;
+}
+/*************************************************************************************/
+
+.body{
+
+    display: flex;
+    flex: 1;
+
+    background-color: #f0f0f0;
+}
+.elements{
+
+    width: 100%;
+    display: flex;
+    flex: 1;
+    margin:10px;
+    background-color: #e2e4e9;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.My_school_children,.My_children_s_results,.Exam_date,.My_children_s_absences{
+    display: flex;
+    align-items: center;
+    
+    height: 200px;
+    width: 400px;
+    margin: 33px;
+
+    background-color: #ffffff;
+    border-radius: 10px;
+
+
+}
+
+
+.My_school_children{
+    color: #25C6DA;
+}
+.My_children_s_results,.My_children_s_absences{
+    color: #FD4B6D;
+}
+.Exam_date{
+    color: #FEB32C;
+}
+.elements div img{
+    max-width: 100%; height: auto;
+}
+.link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*************************************************************************************/
+footer{
+    height: 40px;
+    background-color: #1E88E5;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+/**/

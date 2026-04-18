@@ -1,0 +1,34 @@
+sort1 uses: bubble sort
+How do you know?:
+
+Because after arranging it using sorted10000.txt,
+I found that it is faster than the other.
+real time of :
+sort 1 between 0.07s and .09s
+sort 3 between 0.12s and .2s
+
+
+
+
+
+sort2 uses: merge store
+How do you know?:
+
+Because after arranging it using random10000.txt,
+I found that it is faster than the other two.
+real time of :
+sort 1 between 0.2s and .3s
+sort 2 between 0.06s and .09s
+sort 3 between 0.12s and .23s
+
+
+
+
+
+
+sort3 uses: selection sort
+
+How do you know?:
+we have :
+sort1 is bubble sort and sort2 is merge sort
+so sort3 is selection sort

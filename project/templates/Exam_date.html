@@ -1,0 +1,13 @@
+{% extends "dashboard.html" %}
+
+{% block title %}
+Exam date
+{% endblock %}
+
+{% block main %}
+<div class="elements2">
+    {% for child in children %}
+    <img src="/styles/Exam/{{child.AcademicL}}.jpg" class="Exam_date_img">
+    {% endfor %}
+</div>
+{% endblock %}

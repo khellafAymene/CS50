@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quoted
+{% endblock %}
+
+{% block main %}
+    <form action="/quote" method="GET">
+        <div class="mb-3">
+            <h2>All Stocks</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>symbol</th>
+                            <th>price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- what the function of lookup should put here -->
+                        <tr>
+                            <td>{{stock_data.symbol}}</td>
+                            <td>{{stock_data.price}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+        </div>
+    </form>
+{% endblock %}

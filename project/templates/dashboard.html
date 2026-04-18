@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/styles/logo.png">
+    <link rel="stylesheet" href="/styles/style_dashboard.css">
+    <link rel="stylesheet" href="/styles/style_My_school_children.css">
+    <link rel="stylesheet" href="/styles/style_My_children_s_results.css">
+    <link rel="stylesheet" href="/styles/style_My_children_s_absences.css">
+    <link rel="stylesheet" href="/styles/style_Exam_date.css">
+    <title>{% block title %}Your kid{% endblock %}</title>
+</head>
+<body>
+    <section class="header">
+        <a class="link" href="/logout">
+            <div class="acount">
+                <img src="/styles/acount.ico" >
+                <h2>{{username.first_name}} {{username.last_name}}</h2>
+            </div>
+        </a>
+        <a class="link" href="/">
+            <div class="logo">
+                <img src="/styles/logo.png" >
+                <h2>Your Kid</h2>
+            </div>
+        </a>
+
+    </section>
+    
+    <div class="body">
+        {% block main %}
+        <div class="elements">
+            
+                
+                <section>
+                    <a class="link" href="/templates/My_school_children.html">
+                        <div class="My_school_children" >
+        
+                            <img src="/styles/My school children.jpg" >
+                            <h2>My school children</h2>
+                        </div>
+                    </a>
+                    <a class="link" href="/templates/My_children_s_results.html">
+                        <div class="My_children_s_results">
+                            <img src="/styles/My children's results.jpg" >
+                            <h2>My children's results</h2>
+                        </div>
+                    </a>
+        
+                </section>
+                <section>
+        
+                    <a class="link" href="/templates/Exam_date.html">
+                        <div class="Exam_date">
+                            <img src="/styles/Exam date.jpg" >
+                            <h2>Exam date</h2>
+                        </div>
+                    </a>
+                    <a class="link" href="/templates/My_children_s_absences.html">
+                        <div class="My_children_s_absences">
+                            <img src="/styles/My children's absences.jpg" >
+                            <h2>My children's absences</h2>
+                        </div>
+                    </a>
+        
+        
+                </section>
+        
+              
+                
+
+        </div>
+        {% endblock %}
+    </div>
+
+
+
+
+    <footer></footer>
+</body>
+
+</html>

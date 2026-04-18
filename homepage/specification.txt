@@ -1,0 +1,62 @@
+10 HTML tags :
+<title></title>	:<title>My Webpage</title>
+
+<nav></nav>	:<nav>
+                	<h2>My <span>Webpage</span></h2>
+                	<ul>
+                    		<li><a href="index.html">Home</a></li>
+                    		<li><a href="About-Me.html">About Me</a></li>
+                    		<li><a href="Skills.html">Skills</a></li>
+                    		<li><a href="Contact-Me.html">Contact Me</a></li>
+                	</ul>
+            	 </nav>
+
+<h1></h1>	:<h1>Aymene <span>Khellaf</span></h1>
+<h2></h2>	:<h2>My <span>Webpage</span></h2>
+<h3></h3>	:<h3>I'm a <span>Front-End </span>Developer.</h3>
+<h4></h4>	:<h4>Alsalam ealaykum , my name is </h4>
+<h5></h5>	:<h5><span>Front-End </span>Developer</h5>
+<ul></ul>	:<ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About-Me.html">About Me</a></li>
+                    <li><a href="Skills.html">Skills</a></li>
+                    <li><a href="Contact-Me.html">Contact Me</a></li>
+                 </ul>
+<li></li>	:<li><a href="index.html">Home</a></li>
+<a></a> 	:<a href="https://twitter.com/Aymene_Khellaf" target="_blank"><img src="img/x.png" alt=""></a>
+
+5 CSS properties :
+
+:root{
+    --color1: #ff274b;
+    --color2:#9b88c7;
+    --lightcolor :#ffffff;
+    --bg-color1: #171a1c;
+    --bg-color2:#22282a;
+    --padding: 8%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html{
+    font-size: 16px;
+
+}
+
+.home{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--bg-color1);
+    display: flex;
+    flex-direction: column;
+    color: var(--lightcolor);
+    
+}
+span{
+    color: var(--color1);
+}
